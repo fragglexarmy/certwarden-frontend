@@ -1,5 +1,5 @@
 // react app version
-export const frontendVersion = '0.31.0';
+export const frontendVersion = '0.32.0';
 
 // value for new records on backend
 export const newId = -1;
